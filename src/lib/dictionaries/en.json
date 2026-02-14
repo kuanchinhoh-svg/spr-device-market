@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "Buy, Sell & Trade-In Smartphones in Malaysia | SPR Device Market",
+    "description": "Buy, sell or trade-in smartphones in Malaysia. Instant WhatsApp quotation. Same-day deal at physical stores. Secure and transparent pricing."
+  },
+  "hero": {
+    "headline": "Buy, Sell & Trade-In Smartphones",
+    "headlineHighlight": "Instantly",
+    "headlineEnd": "in Malaysia",
+    "subheadline": "Safe. Transparent. Same-Day Deal.",
+    "cta": "Get Instant Quote on WhatsApp"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Whether you want to buy, sell, or trade-in — we make it simple, fast and transparent.",
+    "items": [
+      {
+        "title": "Sell Your Phone",
+        "description": "Get the best price for your used phone. Quick valuation, instant payment. No hassle."
+      },
+      {
+        "title": "Buy Used Phone",
+        "description": "Professionally tested used phones at unbeatable prices. Quality guaranteed."
+      },
+      {
+        "title": "Trade-In & Upgrade",
+        "description": "Upgrade your phone easily. Trade in your old device and get credit towards a new one."
+      },
+      {
+        "title": "Buy Brand New Phone",
+        "description": "Latest smartphones at competitive prices. Official warranty included."
+      }
+    ],
+    "chatNow": "Chat Now"
+  },
+  "models": {
+    "title": "Popular Models",
+    "subtitle": "Check out our best deals on popular smartphone models. Prices updated daily.",
+    "startingFrom": "Starting from",
+    "unlockBestPrice": "Unlock Best Price"
+  },
+  "whyUs": {
+    "title": "Why Choose SPR Device Market?",
+    "subtitle": "Trusted by thousands of Malaysians for buying, selling and trading-in smartphones.",
+    "reasons": [
+      {
+        "title": "Multiple Physical Outlets Nationwide",
+        "description": "Visit any of our stores across Malaysia for a face-to-face deal."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "No guessing games. We offer clear, competitive pricing upfront."
+      },
+      {
+        "title": "No Hidden Fees",
+        "description": "What you see is what you get. Zero surprise charges or deductions."
+      },
+      {
+        "title": "Professional Device Testing",
+        "description": "Every device goes through a thorough 30-point inspection process."
+      },
+      {
+        "title": "30-Day Limited Warranty",
+        "description": "Selected used devices come with a 30-day warranty for your peace of mind."
+      }
+    ]
+  },
+  "process": {
+    "title": "How It Works",
+    "subtitle": "Four simple steps to buy, sell, or trade-in your smartphone.",
+    "steps": [
+      {
+        "title": "Contact via WhatsApp",
+        "description": "Send us a message with your phone details or requirements."
+      },
+      {
+        "title": "Get Instant Quote",
+        "description": "Receive a fair and transparent price quote within minutes."
+      },
+      {
+        "title": "Visit Store",
+        "description": "Come to any of our physical outlets at your convenience."
+      },
+      {
+        "title": "Complete Deal",
+        "description": "Finalize the transaction with instant payment or collection."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Got questions? We have answers.",
+    "items": [
+      {
+        "question": "How is phone price determined?",
+        "answer": "Phone pricing is determined based on the model, condition, storage capacity, and current market value. We use a transparent evaluation process and provide you with a detailed breakdown of how the price is calculated."
+      },
+      {
+        "question": "Is payment instant?",
+        "answer": "Yes! For selling your phone, we offer instant cash payment or bank transfer upon completing the deal at our store. No waiting period required."
+      },
+      {
+        "question": "Are used phones original?",
+        "answer": "Absolutely. Every used phone we sell goes through a rigorous 30-point inspection to verify authenticity, functionality, and condition. We only deal in genuine devices."
+      },
+      {
+        "question": "Do you accept damaged phones?",
+        "answer": "Yes, we accept phones in various conditions including those with minor damage. The price offered will reflect the device's condition. Contact us on WhatsApp for a quick assessment."
+      },
+      {
+        "question": "Is there warranty?",
+        "answer": "Selected used devices come with a 30-day limited warranty covering hardware defects. Brand new phones include full manufacturer warranty. Details are provided before purchase."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Buy, Sell or Trade-In Today?",
+    "subtitle": "Get the best deal on your smartphone. Chat with us now — it only takes a minute.",
+    "button": "Chat on WhatsApp Now"
+  },
+  "footer": {
+    "description": "With more than 15 years experience in the phone industry. We provide a full range of phone-related services, including LCD screen replacement, Battery replacement, Buzzer replacement, memory upgrade, motherboard repair, water damage, etc.",
+    "contactTitle": "Contact Us",
+    "phone": "018 - 395 4559",
+    "email": "info@sprtech.com.my",
+    "hours": "MON-SUN: 10:00 am - 8:00 pm",
+    "policiesTitle": "Our Policies",
+    "policies": ["Help & FAQs", "Privacy Policy", "Terms & Conditions", "Refund and Returns Policy"],
+    "achievementTitle": "Our Achievement",
+    "hqTitle": "Kepong [HQ]",
+    "hqAddress": "SPR Kepong [HQ], Kuala Lumpur :\n13, Jalan Metro Perdana Timur 2, Taman Usahawan Kepong, 52100 Kepong, Wilayah Persekutuan Kuala Lumpur",
+    "googleMaps": "Google Maps",
+    "branchesTitle": "Our Branches",
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "在马来西亚买卖和以旧换新智能手机 | SPR Device Market",
+    "description": "在马来西亚买卖或以旧换新智能手机。WhatsApp即时报价。实体店当天交易。安全透明的价格。"
+  },
+  "hero": {
+    "headline": "在马来西亚买卖和以旧换新智能手机",
+    "headlineHighlight": "即时",
+    "headlineEnd": "交易",
+    "subheadline": "安全。透明。当天成交。",
+    "cta": "在WhatsApp获取即时报价"
+  },
+  "services": {
+    "title": "我们的服务",
+    "subtitle": "无论您想买、卖还是以旧换新——我们让一切变得简单、快速且透明。",
+    "items": [
+      {
+        "title": "卖手机",
+        "description": "获取二手手机的最佳价格。快速估价，即时付款，无需烦恼。"
+      },
+      {
+        "title": "买二手手机",
+        "description": "专业检测的二手手机，价格无与伦比。质量有保证。"
+      },
+      {
+        "title": "以旧换新升级",
+        "description": "轻松升级您的手机。用旧设备抵扣购买新设备的费用。"
+      },
+      {
+        "title": "买全新手机",
+        "description": "最新款智能手机，价格具有竞争力。附带官方保修。"
+      }
+    ],
+    "chatNow": "立即咨询"
+  },
+  "models": {
+    "title": "热门机型",
+    "subtitle": "查看热门智能手机机型的最优价格。价格每日更新。",
+    "startingFrom": "起价",
+    "unlockBestPrice": "解锁最优价"
+  },
+  "whyUs": {
+    "title": "为什么选择 SPR Device Market？",
+    "subtitle": "深受数千名马来西亚用户信赖，专注于智能手机买卖和以旧换新服务。",
+    "reasons": [
+      {
+        "title": "全国多家实体门店",
+        "description": "到访马来西亚任何一家门店，面对面完成交易。"
+      },
+      {
+        "title": "价格透明",
+        "description": "无需猜测。我们提供清晰、有竞争力的前期报价。"
+      },
+      {
+        "title": "无隐藏费用",
+        "description": "所见即所得。零意外收费或扣款。"
+      },
+      {
+        "title": "专业设备检测",
+        "description": "每台设备都经过严格的30项检测流程。"
+      },
+      {
+        "title": "30天有限保修",
+        "description": "指定二手设备附带30天保修，让您安心无忧。"
+      }
+    ]
+  },
+  "process": {
+    "title": "交易流程",
+    "subtitle": "四个简单步骤完成智能手机的买卖或以旧换新。",
+    "steps": [
+      {
+        "title": "通过WhatsApp联系",
+        "description": "发送您的手机详情或需求给我们。"
+      },
+      {
+        "title": "获取即时报价",
+        "description": "在几分钟内收到公正透明的报价。"
+      },
+      {
+        "title": "到访门店",
+        "description": "在您方便的时候来我们任意一家实体店。"
+      },
+      {
+        "title": "完成交易",
+        "description": "即时付款或取货，完成整个交易。"
+      }
+    ]
+  },
+  "faq": {
+    "title": "常见问题",
+    "subtitle": "有疑问？我们来解答。",
+    "items": [
+      {
+        "question": "手机价格是如何确定的？",
+        "answer": "手机定价基于型号、状况、存储容量和当前市场价值。我们采用透明的评估流程，并为您提供详细的价格计算明细。"
+      },
+      {
+        "question": "付款是即时的吗？",
+        "answer": "是的！出售手机时，我们在门店完成交易后提供即时现金支付或银行转账。无需等待期。"
+      },
+      {
+        "question": "二手手机是正品吗？",
+        "answer": "当然是。我们出售的每部二手手机都经过严格的30项检测，以验证其真实性、功能性和状况。我们只经营正品设备。"
+      },
+      {
+        "question": "你们接受损坏的手机吗？",
+        "answer": "是的，我们接受各种状况的手机，包括有轻微损坏的。报价将根据设备状况而定。通过WhatsApp联系我们进行快速评估。"
+      },
+      {
+        "question": "有保修吗？",
+        "answer": "指定二手设备附带30天有限保修，涵盖硬件缺陷。全新手机包含完整的制造商保修。购买前会提供详细信息。"
+      }
+    ]
+  },
+  "cta": {
+    "title": "准备好今天买卖或以旧换新了吗？",
+    "subtitle": "获取您的智能手机最优报价。立即与我们聊天——只需一分钟。",
+    "button": "在WhatsApp上聊天"
+  },
+  "footer": {
+    "description": "拥有超过15年的手机行业经验。我们提供全方位的手机相关服务，包括LCD屏幕更换、电池更换、蜂鸣器更换、内存升级、主板维修、进水维修等。",
+    "contactTitle": "联系我们",
+    "phone": "018 - 395 4559",
+    "email": "info@sprtech.com.my",
+    "hours": "周一至周日: 10:00 am - 8:00 pm",
+    "policiesTitle": "我们的政策",
+    "policies": ["帮助与常见问题", "隐私政策", "条款与条件", "退款与退货政策"],
+    "achievementTitle": "我们的成就",
+    "hqTitle": "Kepong 总部",
+    "hqAddress": "SPR Kepong [HQ], Kuala Lumpur :\n13, Jalan Metro Perdana Timur 2, Taman Usahawan Kepong, 52100 Kepong, Wilayah Persekutuan Kuala Lumpur",
+    "googleMaps": "谷歌地图",
+    "branchesTitle": "我们的分店",
+    "rights": "版权所有。"
+  }
+}
